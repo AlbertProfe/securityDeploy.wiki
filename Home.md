@@ -25,6 +25,9 @@
 
 # AWS EC2
 
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a87536d0-62b3-46c9-ad57-6443286afed4)
+
+
 # Code
 
 ## Java Spring
