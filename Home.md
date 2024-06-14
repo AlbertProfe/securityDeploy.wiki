@@ -115,9 +115,9 @@ And run it:
 
 `java -jar demosecurity.jar`
 
-###P Port 8088
+### Port 8088
 
-Our Spring Boot is configured at **port 8088**, so we nee to edit the inbound rules:
+Our **Spring Boot** is configured at **port 8088**, so we nee to edit the `inbound rules`:
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/9c7e8ac8-9cf7-481c-9370-d21ce993e67a)
 
