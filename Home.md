@@ -115,6 +115,12 @@ And run it:
 
 `java -jar demosecurity.jar`
 
+###P Port 8088
+
+Our Spring Boot is configured at **port 8088**, so we nee to edit the inbound rules:
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/9c7e8ac8-9cf7-481c-9370-d21ce993e67a)
+
 
 # Code
 
@@ -271,7 +277,9 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 
 # Output
 
-Open browser at `http://localhost:8088/`
+## Local
+
+Open the browser at `http://localhost:8088/`
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/70b16cc0-3761-4b4b-a038-ad60a1387fa4)
 
@@ -282,6 +290,15 @@ Open browser at `http://localhost:8088/`
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/936a4faf-e5b5-4d5b-84c5-fb7292ee749b)
 
 
+## Remote
+
+`http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home`
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/0d40e357-6245-4ad4-b521-2029c89f7434)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/eb7b58f3-a504-4e5b-84ae-c5b39cc04257)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/0170abdf-05e5-4820-9795-74df23e9bfe8)
 
 
 
