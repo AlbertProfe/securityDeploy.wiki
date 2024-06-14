@@ -52,6 +52,8 @@ Build the Project. To build the project and package it into a JAR (Java ARchive)
 
 ### Create Virtual Machine
 
+For instance, you could create a Linux Amazon machine or a Ubuntu Server 22.0. And by creating the VM you should not forget the key pair to connect to instance from your local.
+
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a87536d0-62b3-46c9-ad57-6443286afed4)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/dbc99e26-b85e-4ce6-81cd-e3c1178ae74e)
@@ -62,19 +64,34 @@ Build the Project. To build the project and package it into a JAR (Java ARchive)
 
 ### Connect VM by SSH
 
-Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the ssh command from EC2 AWS visual console. 
+Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the ssh command from EC2 AWS visual console following these steps:
+
+Instance ID: [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/ec2/home?region=eu-central-1#InstanceDetails:instanceId=i-014b57b86a116762a)(securitydeploy)
+
+1. Open an SSH client.
+2. Locate your private key file. The key used to launch this instance is securitydeploy.pem
+3. Run this command, if necessary, to ensure your key is not publicly viewable.
+
+`chmod 400 "securitydeploy.pem"`
+
+4. Connect to your instance using its Public DNS:
+
+`ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
+
+ 
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/15f7e40d-8921-4047-a575-63482197dd3b)
 
 
-`chmod 400 ec2-instance.pem`
-
 
 After that, copy the SSH command as shown in the SSH tab on **Connect to Instance** and paste in the terminal and click enter.
 
-`ssh -i "SpringSecurityAWSEC2.pem" ec2-user@ec4-7-41-144-758.compute-1.amazonaws.com `
+`ssh -i "SpringSecurityAWSEC2.pem" ec2-user@ec4-7-41-144-758.compute-1.amazonaws.com`
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6a19beef-f784-44e7-860d-3d9e069dca1d)
+
 
 ## Install **Java** & run `.jar`
 
