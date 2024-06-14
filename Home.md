@@ -79,12 +79,9 @@ Instance ID: [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/e
 `ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
 
  
-
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/15f7e40d-8921-4047-a575-63482197dd3b)
-
-
 
 After that, copy the SSH command like it is shown in the SSH tab on **Connect to Instance** paste it in the terminal and click enter.
 
@@ -93,12 +90,30 @@ After that, copy the SSH command like it is shown in the SSH tab on **Connect to
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6a19beef-f784-44e7-860d-3d9e069dca1d)
 
 
-## Install **Java**, upload & run `.jar`
+## Install **Java**
 
 - [How To Install Java with Apt on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-22-04)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a52f89d5-49c7-4517-8f32-09bdac78991a)
 
+## upload & run `.jar`
+
+You can use ssh or from your directory:
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/9a70dc71-aa31-426f-a580-f56ba7d89454)
+
+`scp `: security copy
+`scp -i securitydeploy.pem demosecurity.jar ubuntu@ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:~/`
+
+Now, we need `ssh` to access **Ubuntu 22 server** on `EC2` to run our `.jar`:
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/c94fe235-e1c0-4dd0-8130-f99a08b0f6f3)
+
+And run it:
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6d355c0e-964e-4845-8062-b9c93a15317c)
+
+`java -jar demosecurity.jar`
 
 
 # Code
