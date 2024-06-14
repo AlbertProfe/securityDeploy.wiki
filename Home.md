@@ -27,12 +27,12 @@
 
 - Spring Boot Deploy:
 
-(1) Create and test Spring Boot App
-(2) Get app–0.0.1-SNAPSHOT.jar from target: app.jar
-(3) Create AWS EC2 VM T2.micro Linux
-(4) Log in from local to EC2 VM with SSH .pem file
-(5) install JAVA and upload app.jar
-(6) run app.jar
+1. Create and test Spring Boot App
+1. Get app–0.0.1-SNAPSHOT.jar from target: app.jar
+1. Create AWS EC2 VM T2.micro Linux
+1. Log in from local to EC2 VM with SSH .pem file
+1. install JAVA and upload app.jar
+1. run app.jar
 
 ## AWS EC2
 
