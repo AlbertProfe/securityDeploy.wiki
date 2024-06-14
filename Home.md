@@ -23,9 +23,20 @@
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/3cd84a55-40c7-41ee-8ea5-696c308485dc)
 
-# AWS EC2
+# Step-by-step guide
 
-## Create Virtual Machine
+- Spring Boot Deploy:
+
+(1) Create and test Spring Boot App
+(2) Get app–0.0.1-SNAPSHOT.jar from target: app.jar
+(3) Create AWS EC2 VM T2.micro Linux
+(4) Log in from local to EC2 VM with SSH .pem file
+(5) install JAVA and upload app.jar
+(6) run app.jar
+
+## AWS EC2
+
+### Create Virtual Machine
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a87536d0-62b3-46c9-ad57-6443286afed4)
 
@@ -35,7 +46,7 @@
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/ee957942-9356-4450-8f6e-4e4f846ad2c3)
 
-## Connect VM by SSH
+### Connect VM by SSH
 
 Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the ssh command from EC2 AWS visual console. 
 
@@ -50,6 +61,8 @@ Now, go to the folder where your downloaded `.pem` file is and open the terminal
 After that, copy the SSH command as shown in the SSH tab on **Connect to Instance** and paste in the terminal and click enter.
 
 `ssh -i "SpringSecurityAWSEC2.pem" ec2-user@ec4-7-41-144-758.compute-1.amazonaws.com `
+
+## Install **Java** & run `.jar`
 
 # Code
 
