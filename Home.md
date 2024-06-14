@@ -1,18 +1,23 @@
 # Project Overview
 
-- Create a Spring Boot Security Thymeleaf project
-- Deploy by SSH to EC2 AWS
+- Create a S**pring Boot Security Thymeleaf** project
+- Deploy by `SSH` to **EC2 AWS**
 
 # Tech stack
 
-- Spring Boot init
-- Java 11
+- Spring Boot `init`
+- `Java 11`
 - IntellIJIdea IDE
 - Thymeleaf
 - Security starter
 - AWS EC2: linux VM
 - SSH
 
+**References**
+
+- [Spring Security](https://spring.io/projects/spring-security)
+- [Securing a Web Application](https://spring.io/guides/gs/securing-web)
+- [Spring Boot Demo Security](https://github.com/AlbertProfe/JAVA2020-SpringBoot/tree/main/demoSecurity/src/main/java/com/example/demoSecurity)
 
 # Tree-folder
 
@@ -174,6 +179,8 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 </details>
 
 # Output
+
+Open browser at `http://localhost:8088/`
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/70b16cc0-3761-4b4b-a038-ad60a1387fa4)
 
