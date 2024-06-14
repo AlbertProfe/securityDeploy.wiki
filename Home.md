@@ -86,14 +86,20 @@ Instance ID: [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/e
 
 
 
-After that, copy the SSH command as shown in the SSH tab on **Connect to Instance** and paste in the terminal and click enter.
+After that, copy the SSH command like it is shown in the SSH tab on **Connect to Instance** paste it in the terminal and click enter.
 
-`ssh -i "SpringSecurityAWSEC2.pem" ec2-user@ec4-7-41-144-758.compute-1.amazonaws.com`
+`ssh -i "securitydeploy.pem" ubuntu@ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6a19beef-f784-44e7-860d-3d9e069dca1d)
 
 
 ## Install **Java** & run `.jar`
+
+- [How To Install Java with Apt on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-22-04)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a52f89d5-49c7-4517-8f32-09bdac78991a)
+
+
 
 # Code
 
