@@ -37,11 +37,14 @@
 
 ## Connect VM by SSH
 
-Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. 
-
-`chmod 400 ec2-instance.pem`
+Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the ssh command from EC2 AWS visual console. 
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/15f7e40d-8921-4047-a575-63482197dd3b)
+
+
+`chmod 400 ec2-instance.pem`
 
 
 After that, copy the SSH command as shown in the SSH tab on **Connect to Instance** and paste in the terminal and click enter.
