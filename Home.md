@@ -25,8 +25,28 @@
 
 # AWS EC2
 
+## Create Virtual Machine
+
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a87536d0-62b3-46c9-ad57-6443286afed4)
 
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/dbc99e26-b85e-4ce6-81cd-e3c1178ae74e)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/4dea405b-15a7-4b0d-96d6-acd3b3cde752)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/ee957942-9356-4450-8f6e-4e4f846ad2c3)
+
+## Connect VM by SSH
+
+Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. 
+
+`chmod 400 ec2-instance.pem`
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
+
+After that, copy the SSH command as shown in the SSH tab on **Connect to Instance** and paste in the terminal and click enter.
+
+`ssh -i "SpringSecurityAWSEC2.pem" ec2-user@ec4-7-41-144-758.compute-1.amazonaws.com `
 
 # Code
 
