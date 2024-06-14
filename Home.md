@@ -10,6 +10,8 @@
 - IntellIJIdea IDE
 - Thymeleaf
 - Security starter
+- AWS EC2: linux VM
+- SSH
 
 
 # Tree-folder
@@ -172,6 +174,16 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 </details>
 
 # Output
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/70b16cc0-3761-4b4b-a038-ad60a1387fa4)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/cfcdbdbe-cb33-4d16-821c-2c5e033dde18)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/1361b05d-3ec2-4ec6-b2d1-537632cf51e2)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/936a4faf-e5b5-4d5b-84c5-fb7292ee749b)
+
+
 
 
 
