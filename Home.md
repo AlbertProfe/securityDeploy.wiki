@@ -292,7 +292,7 @@ Open the browser at `http://localhost:8088/`
 
 ## Remote
 
-`http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home`
+`http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home`: [link](http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/0d40e357-6245-4ad4-b521-2029c89f7434)
 
