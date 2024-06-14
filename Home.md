@@ -10,7 +10,7 @@
 - IntellIJIdea IDE
 - Thymeleaf
 - Security starter
-- AWS EC2: linux VM
+- AWS EC2: Linux VM, **Ubuntu Server 22.0**
 - SSH
 
 **References**
