@@ -34,6 +34,20 @@
 1. install JAVA and upload app.jar
 1. run app.jar
 
+## Create the SNAPSHOOT
+
+Ensure Maven is Installed. Make sure you have Maven installed on your system. You can check this by running:
+
+`sh mvn -version`
+
+Navigate to the Project Directory and open a terminal or command prompt and navigate to the root directory of your **Spring Boot project.**
+
+Build the Project. To build the project and package it into a JAR (Java ARchive) file, use the following Maven command:
+
+`mvn clean package
+`
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/8e10f4bd-b6b9-4990-b00c-ae70f0dd0cae)
+
 ## AWS EC2
 
 ### Create Virtual Machine
