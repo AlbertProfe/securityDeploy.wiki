@@ -93,7 +93,7 @@ After that, copy the SSH command like it is shown in the SSH tab on **Connect to
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6a19beef-f784-44e7-860d-3d9e069dca1d)
 
 
-## Install **Java** & run `.jar`
+## Install **Java**, upload & run `.jar`
 
 - [How To Install Java with Apt on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-22-04)
 
