@@ -44,8 +44,8 @@ Navigate to the Project Directory and open a terminal or command prompt and navi
 
 Build the Project. To build the project and package it into a JAR (Java ARchive) file, use the following Maven command:
 
-`mvn clean package
-`
+`mvn clean package`
+
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/8e10f4bd-b6b9-4990-b00c-ae70f0dd0cae)
 
 ## AWS EC2
