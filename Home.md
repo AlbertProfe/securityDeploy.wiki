@@ -153,6 +153,11 @@ Our **Spring Boot** is configured at **port 8088**, so we nee to edit the `inbou
 
 ## Java Spring
 
+### MvcConfig
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/c9309108-af73-4b22-a075-90da62405f33)
+
+
 The class `MvcConfig `that implements `WebMvcConfigurer`. The `addViewControllers` method configures simple automated **controllers** for specific URLs. It **maps**:
 
 - the URL "/home" to the "home" view,
@@ -188,6 +193,10 @@ public class MvcConfig implements WebMvcConfigurer {
 ```
 </details>
 
+
+### WebSecurityConfig
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/fc709ccd-f7d5-403c-a13c-4b6a756b984e)
 
 This code **configures web security for an application.**
 
