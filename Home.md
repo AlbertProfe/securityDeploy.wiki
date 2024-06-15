@@ -153,6 +153,15 @@ Our **Spring Boot** is configured at **port 8088**, so we nee to edit the `inbou
 
 ## Java Spring
 
+The class `MvcConfig `that implements `WebMvcConfigurer`. The `addViewControllers` method configures simple automated **controllers** for specific URLs. It **maps**:
+
+- the URL "/home" to the "home" view,
+- the root URL "/" to the "home" view,
+- the URL "/hello" to the "hello" view,
+- and the URL "/login" to the "login" view.
+
+This means when users visit these URLs, they are directed to the corresponding HTML pages **without needing a dedicated controller for each view.**
+
 
 <details>
     <summary>MvcConfig v0.3.0</summary>
@@ -178,6 +187,20 @@ public class MvcConfig implements WebMvcConfigurer {
 
 ```
 </details>
+
+
+This code **configures web security for an application.**
+
+The `WebSecurityConfig` class is annotated with `@Configuration` and `@EnableWebSecurity`, indicating that it is a configuration class for web security.
+
+The configure method sets up `HTTP security`. It allows unrestricted access to the root URL ("/") and the `home` URL ("/home"), while requiring authentication for any other requests. Form-based login is enabled with the `login` page set to "/login", and both `login` and `logout` functionalities are allowed for all users.
+
+The `userDetailsService` method **creates an in-memory user store**.
+
+- It defines a single user with the username "albert", password "1234", and role "USER".
+- The `User.withDefaultPasswordEncoder()` method is used to create the user, which is then managed by an `InMemoryUserDetailsManager`.
+
+This setup is mainly for development and testing purposes and not recommended for production due to the use of plain text passwords and in-memory storage.
 
 <details>
     <summary>WebSecurityConfig</summary>
@@ -275,7 +298,7 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 
 
 <details>
-    <summary>Login,html</summary>
+    <summary>Login.html</summary>
 
 ```html
 
