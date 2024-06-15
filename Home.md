@@ -202,7 +202,15 @@ This code **configures web security for an application.**
 
 The `WebSecurityConfig` class is annotated with `@Configuration` and `@EnableWebSecurity`, indicating that it is a configuration class for web security.
 
-The configure method sets up `HTTP security`. It allows unrestricted access to the root URL ("/") and the `home` URL ("/home"), while requiring authentication for any other requests. Form-based login is enabled with the `login` page set to "/login", and both `login` and `logout` functionalities are allowed for all users.
+**configure**
+
+The configure method sets up `HTTP security`.
+
+- It allows unrestricted access to the root URL ("/") and the `home` URL ("/home")
+- While requiring authentication for any other requests
+- Form-based login is enabled with the `login` page set to "/login": `login` and `logout` functionalities are allowed for all users.
+
+**userDetailsService**
 
 The `userDetailsService` method **creates an in-memory user store**.
 
