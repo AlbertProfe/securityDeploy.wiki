@@ -1,16 +1,17 @@
 # Project Overview
 
 - Create a S**pring Boot Security Thymeleaf** project
-- Deploy by `SSH` to **EC2 AWS**
+- Build a **.jar**
+- Deploy **.jar** by `SSH` to **EC2 AWS**
 
 # Tech stack
 
-- Spring Boot `init`
+- [Spring Boot](https://start.spring.io/) `init`
 - `Java 11`
 - IntellIJIdea IDE
-- Thymeleaf
+- [Thymeleaf](https://www.thymeleaf.org/)
 - Security starter
-- AWS EC2: Linux VM, **Ubuntu Server 22.0**
+- [AWS EC2](https://aws.amazon.com/pm/ec2/): Linux VM, **Ubuntu Server 22.0**
 - SSH
 
 **References**
@@ -18,6 +19,8 @@
 - [Spring Security](https://spring.io/projects/spring-security)
 - [Securing a Web Application](https://spring.io/guides/gs/securing-web)
 - [Spring Boot Demo Security](https://github.com/AlbertProfe/JAVA2020-SpringBoot/tree/main/demoSecurity/src/main/java/com/example/demoSecurity)
+- [Get started with Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
+- [What is the Secure Shell (SSH) protocol?](https://www.cloudflare.com/learning/access-management/what-is-ssh/)
 
 # Tree-folder
 
@@ -25,24 +28,24 @@
 
 # Step-by-step guide
 
-- Spring Boot Deploy:
+**Spring Boot Deploy:**
 
-1. Create and test Spring Boot App
-1. Get app–0.0.1-SNAPSHOT.jar from target: app.jar
-1. Create AWS EC2 VM T2.micro Linux
-1. Log in from local to EC2 VM with SSH .pem file
-1. install JAVA and upload app.jar
-1. run app.jar
+1. Create and test `Spring Boot App`
+1. Get `app–0.0.1-SNAPSHOT.jar` from target: **app.jar**
+1. Create AWS EC2 VM `T2.micro Linux`
+1. Login from local to EC2 VM with **SSH .pem file**
+1. Install JAVA and upload **app.jar**
+1. Run **app.jar**
 
-## Create the SNAPSHOOT
+## Create the SNAPSHOT
 
 Ensure Maven is Installed. Make sure you have Maven installed on your system. You can check this by running:
 
 `sh mvn -version`
 
-Navigate to the Project Directory and open a terminal or command prompt and navigate to the root directory of your **Spring Boot project.**
+Navigate to the Project Directory open a terminal or command prompt and `navigate to the root directory` of your **Spring Boot project.**
 
-Build the Project. To build the project and package it into a JAR (Java ARchive) file, use the following Maven command:
+Build the Project. To build the project and package it into a `JAR` (Java Archive) file, use the following Maven command:
 
 `mvn clean package`
 
@@ -52,7 +55,7 @@ Build the Project. To build the project and package it into a JAR (Java ARchive)
 
 ### Create Virtual Machine
 
-For instance, you could create a Linux Amazon machine or a Ubuntu Server 22.0. And by creating the VM you should not forget the key pair to connect to instance from your local.
+For instance, you could create a Linux Amazon machine or a Ubuntu Server 22.0, by creating the VM you should not forget the key pair to connect to the instance from your local.
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/a87536d0-62b3-46c9-ad57-6443286afed4)
 
@@ -64,13 +67,20 @@ For instance, you could create a Linux Amazon machine or a Ubuntu Server 22.0. A
 
 ### Connect VM by SSH
 
-Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the ssh command from EC2 AWS visual console following these steps:
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/299dbdb4-1ddc-47db-957e-b8d872f8ec10)
 
-Instance ID: [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/ec2/home?region=eu-central-1#InstanceDetails:instanceId=i-014b57b86a116762a)(securitydeploy)
+> [!NOTE]
+> Please keep the keypair handy in the same folder as a jar file: `demosecurity.jar` & `securitydeploy.pem`
 
-1. Open an SSH client.
-2. Locate your private key file. The key used to launch this instance is securitydeploy.pem
-3. Run this command, if necessary, to ensure your key is not publicly viewable.
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
+Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the SSH command from the EC2 AWS visual console following these steps:
+
+Instance ID (securitydeploy): [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/ec2/home?region=eu-central-1#InstanceDetails:instanceId=i-014b57b86a116762a)
+
+1. Open an **SSH client.**
+2. Locate your private key file. The key used to launch this instance is `securitydeploy.pem`
+3. Run this command, if necessary, to ensure your key **is not publicly viewable.**
 
 `chmod 400 "securitydeploy.pem"`
 
@@ -79,11 +89,11 @@ Instance ID: [i-014b57b86a116762a](https://eu-central-1.console.aws.amazon.com/e
 `ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
 
  
-![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/15f7e40d-8921-4047-a575-63482197dd3b)
 
-After that, copy the SSH command like it is shown in the SSH tab on **Connect to Instance** paste it in the terminal and click enter.
+After that, copy the SSH command like it is shown in the SSH tab on **Connect to Instance**. paste it in the terminal and click enter.
 
 `ssh -i "securitydeploy.pem" ubuntu@ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
 
@@ -98,11 +108,15 @@ After that, copy the SSH command like it is shown in the SSH tab on **Connect to
 
 ## upload & run `.jar`
 
-You can use ssh or from your directory:
+You could:
+
+1. use the `ssh` connection or
+2. (if it fails) excute upload with `scp` right from your local directory:
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/9a70dc71-aa31-426f-a580-f56ba7d89454)
 
-`scp `: security copy
+`scp`: security [copy](https://support.rapyd.cloud/en/articles/8415120-what-is-the-scp-command-in-linux-with-examples)
+
 `scp -i securitydeploy.pem demosecurity.jar ubuntu@ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:~/`
 
 Now, we need `ssh` to access **Ubuntu 22 server** on `EC2` to run our `.jar`:
