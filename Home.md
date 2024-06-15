@@ -1,6 +1,6 @@
 # Project Overview
 
-- Create a S**pring Boot Security Thymeleaf** project
+- Create a **Spring Boot Security Thymeleaf** project
 - Build a **.jar**
 - Deploy **.jar** by `SSH` to **EC2 AWS**
 
