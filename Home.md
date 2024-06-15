@@ -65,14 +65,22 @@ For instance, you could create a Linux Amazon machine or a Ubuntu Server 22.0, b
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/ee957942-9356-4450-8f6e-4e4f846ad2c3)
 
-### Connect VM by SSH
+### Connect VM Ubuntu Linux 
+
+#### Connect to instance: SSH client
+
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/ff6ec25e-09ca-4da0-896f-319fe359b75e)
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/299dbdb4-1ddc-47db-957e-b8d872f8ec10)
 
 > [!NOTE]
 > Please keep the keypair handy in the same folder as a jar file: `demosecurity.jar` & `securitydeploy.pem`
 
-![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/554ce93d-c162-4755-9e24-615eb14dbdba)
+
 
 Now, go to the folder where your downloaded `.pem` file is and open the terminal to connect to the `EC2` instance via `SSH`. Get the SSH command from the EC2 AWS visual console following these steps:
 
@@ -90,7 +98,6 @@ Instance ID (securitydeploy): [i-014b57b86a116762a](https://eu-central-1.console
 
  
 
-
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/15f7e40d-8921-4047-a575-63482197dd3b)
 
 After that, copy the SSH command like it is shown in the SSH tab on **Connect to Instance**. paste it in the terminal and click enter.
@@ -98,6 +105,12 @@ After that, copy the SSH command like it is shown in the SSH tab on **Connect to
 `ssh -i "securitydeploy.pem" ubuntu@ec2-3-68-82-57.eu-central-1.compute.amazonaws.com`
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/6a19beef-f784-44e7-860d-3d9e069dca1d)
+
+#### Connect to instance: EC2 instance Connect
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/2a3853e6-cff1-4525-bc7e-f55dae14fdac)
+
+![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/8f1ab859-b84f-45fe-9f2f-540d2b633123)
 
 
 ## Install **Java**
