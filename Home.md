@@ -271,7 +271,7 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 </details>
 
 <details>
-    <summary>WebSecurityConfig with several users</summary>
+    <summary>userDetailsService() with several users</summary>
 
 ```java
 @Bean
