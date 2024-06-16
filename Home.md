@@ -16,11 +16,23 @@
 
 **References**
 
+Spring Boot Security:
+
 - [Spring Security](https://spring.io/projects/spring-security)
 - [Securing a Web Application](https://spring.io/guides/gs/securing-web)
 - [Spring Boot Demo Security](https://github.com/AlbertProfe/JAVA2020-SpringBoot/tree/main/demoSecurity/src/main/java/com/example/demoSecurity)
+
+AWS EC2 & SSH:
+
 - [Get started with Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
 - [What is the Secure Shell (SSH) protocol?](https://www.cloudflare.com/learning/access-management/what-is-ssh/)
+
+Thymeleaf:
+
+- [Thymeleaf](https://albertprofe.dev/springboot/boot-concepts-th.html)
+- [Spring Boot View](https://albertprofe.dev/springboot/boot-concepts-view.html)
+- [Thymeleaf](https://www.thymeleaf.org/)
+- [employyecourse project](https://github.com/AlbertProfe/employeecourse/wiki)
 
 # Tree-folder
 
