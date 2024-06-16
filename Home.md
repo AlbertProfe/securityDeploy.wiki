@@ -410,6 +410,8 @@ This HTML file provides a **login form for users to sign in**, with messages for
 
 # Set environment variables
 
+- [Externalized Configuration](https://docs.spring.io/spring-boot/docs/2.1.x/reference/html/boot-features-external-config.html)
+- [direnv – unclutter your .profile](https://direnv.net/)
 1. Install `direnv`:
 
 ````
