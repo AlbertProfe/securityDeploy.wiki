@@ -32,7 +32,7 @@ Thymeleaf:
 - [Thymeleaf](https://albertprofe.dev/springboot/boot-concepts-th.html)
 - [Spring Boot View](https://albertprofe.dev/springboot/boot-concepts-view.html)
 - [Thymeleaf](https://www.thymeleaf.org/)
-- [employyecourse project](https://github.com/AlbertProfe/employeecourse/wiki)
+- [employeecourse project](https://github.com/AlbertProfe/employeecourse/wiki)
 
 # Tree-folder
 
