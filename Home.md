@@ -8,7 +8,7 @@
 
 - [Spring Boot](https://start.spring.io/) `init`
 - `Java 11`
-- IntellIJIdea IDE
+- [IntellIJIdea IDE](https://www.jetbrains.com/idea/)
 - [Thymeleaf](https://www.thymeleaf.org/)
 - Security starter
 - [AWS EC2](https://aws.amazon.com/pm/ec2/): Linux VM, **Ubuntu Server 22.0**
