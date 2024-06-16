@@ -447,14 +447,12 @@ direnv allow
 ````
 echo $API_KEY
 sk-proj-oqHcx6hjqPNhRZi7MpfHT
-
 ````
 6. Configure Spring Boot to Use Environment Variables:
 
 ````
 spring.datasource.username=${DB_USERNAME}
 spring.datasource.password=${DB_PASSWORD}
-
 ````
 
 # Output
