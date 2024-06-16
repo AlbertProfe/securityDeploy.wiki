@@ -408,6 +408,40 @@ This HTML file provides a **login form for users to sign in**, with messages for
 ```
 </details>
 
+# Set environment variables
+
+1. Install `direnv`:
+
+````
+sudo apt update
+sudo apt install direnv
+````
+
+2. Configure `direnv`:
+
+````
+echo 'eval "$(direnv hook bash)"' >> ~/.bashrc
+source ~/.bashrc
+````
+3. Create the .envrc file:
+
+````
+echo 'export API_KEY="$(bw get password api-key)"' > .envrc
+````
+4. Allow `direnv` to load the `.envrc` file:
+
+````
+direnv allow
+````
+
+5. Verify the Environment Variable
+
+````
+echo $API_KEY
+
+````
+
+
 # Output
 
 ## Local
