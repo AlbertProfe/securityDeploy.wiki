@@ -270,6 +270,36 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 ```
 </details>
 
+<details>
+    <summary>WebSecurityConfig with several users</summary>
+
+```java
+@Bean
+@Override
+public UserDetailsService userDetailsService() {
+    UserDetails user1 = User.withDefaultPasswordEncoder()
+            .username("albert")
+            .password("1234")
+            .roles("USER")
+            .build();
+
+    UserDetails user2 = User.withDefaultPasswordEncoder()
+            .username("brenda")
+            .password("5678")
+            .roles("USER")
+            .build();
+
+    UserDetails admin = User.withDefaultPasswordEncoder()
+            .username("charlie")
+            .password("adminpass")
+            .roles("ADMIN")
+            .build();
+
+    return new InMemoryUserDetailsManager(user1, user2, admin);
+}
+```
+</details>
+
 ## HTML
 
 <details>
