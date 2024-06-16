@@ -412,6 +412,7 @@ This HTML file provides a **login form for users to sign in**, with messages for
 
 - [Externalized Configuration](https://docs.spring.io/spring-boot/docs/2.1.x/reference/html/boot-features-external-config.html)
 - [direnv – unclutter your .profile](https://direnv.net/)
+
 1. Install `direnv`:
 
 ````
@@ -428,7 +429,11 @@ source ~/.bashrc
 3. Create the .envrc file:
 
 ````
-echo 'export API_KEY="$(bw get password api-key)"' > .envrc
+cd ~/my-spring-boot-app
+echo 'export DB_USERNAME="ReadOnlyUser"' > .envrc
+echo 'export DB_PASSWORD="P@ssw0rd1"' >> .envrc
+echo 'export API_KEY="sk-proj-oqHcx6hjqPNhRZi7MpfHT"' > .envrc
+
 ````
 4. Allow `direnv` to load the `.envrc` file:
 
@@ -440,9 +445,16 @@ direnv allow
 
 ````
 echo $API_KEY
+sk-proj-oqHcx6hjqPNhRZi7MpfHT
 
 ````
+6. Configure Spring Boot to Use Environment Variables:
 
+````
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+
+````
 
 # Output
 
