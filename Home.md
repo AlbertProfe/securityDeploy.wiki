@@ -302,6 +302,16 @@ public UserDetailsService userDetailsService() {
 
 ## HTML
 
+### Hello
+
+This HTML file generates a "Hello" page personalized for the **logged-in user**. It uses `Thymeleaf` and `Spring Security integration` for rendering dynamic content and handling security.
+
+
+- **Thymeleaf**: A server-side Java template engine.
+- **`th:inline="text"`**: Enables text inline mode for Thymeleaf.
+- **`[[${#httpServletRequest.remoteUser}]]`**: Displays the username of the logged-in user.
+- **Logout Form**: A form to sign out the user.
+
 <details>
     <summary>Hello.html</summary>
 
@@ -323,6 +333,12 @@ public UserDetailsService userDetailsService() {
 ```
 </details>
 
+### Home
+
+This HTML file creates a home page with a welcome message and a link to the "Hello" page.
+
+- **Welcome Message**: A simple "Welcome!" heading.
+- **Link to Hello Page**: A link that navigates to the "Hello" page.
 
 <details>
     <summary>Home.html</summary>
@@ -342,6 +358,14 @@ public UserDetailsService userDetailsService() {
 
 ```
 </details>
+
+### Login
+
+This HTML file provides a **login form for users to sign in**, with messages for `invalid` login attempts and `successful` logout.
+
+- **Error Message**: Displays if login fails.
+- **Logout Message**: Displays if the user has logged out.
+- **Login Form**: Contains fields for username and password, and a submit button. The form action is set to `/login`.
 
 
 <details>
