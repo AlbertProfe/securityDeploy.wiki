@@ -412,6 +412,7 @@ This HTML file provides a **login form for users to sign in**, with messages for
 
 - [Externalized Configuration](https://docs.spring.io/spring-boot/docs/2.1.x/reference/html/boot-features-external-config.html)
 - [direnv – unclutter your .profile](https://direnv.net/)
+- [Spring Boot with Docker](https://spring.io/guides/gs/spring-boot-docker): [Docker Compose Support in Spring Boot 3.1](https://spring.io/blog/2023/06/21/docker-compose-support-in-spring-boot-3-1) & [Profiles](https://docs.spring.io/spring-boot/reference/features/profiles.html)
 
 1. Install `direnv`:
 
