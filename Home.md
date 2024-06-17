@@ -470,7 +470,7 @@ Open the browser at `http://localhost:8088/`
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/936a4faf-e5b5-4d5b-84c5-fb7292ee749b)
 
 
-## Remote (AWS EC2 t2.mcicro Ubuntu 22.0 server)
+## Remote (AWS EC2 t2.micro Ubuntu 22.0 server)
 
 **Spring Boot Security** executing at AWS EC2 Ubuntu 22.0 server. It publishes at URL: 
 
