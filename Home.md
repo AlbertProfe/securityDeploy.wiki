@@ -476,7 +476,7 @@ Open the browser at `http://localhost:8088/`
 
 `http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home`: [link](http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home)
 
-`http://ec2-3-79-242-20.eu-central-1.compute.amazonaws.com:8088/login`: [link](http://ec2-3-79-242-20.eu-central-1.compute.amazonaws.com:8088/login)
+`http://ec2-3-79-242-20.eu-central-1.compute.amazonaws.com:8088/home`: [link](http://ec2-3-79-242-20.eu-central-1.compute.amazonaws.com:8088/home)
 
 > [!NOTE]
 > When an **AWS EC2 instance, such as a t2.micro**, is stopped and then started again, it receives a **new public IP address**.
