@@ -470,11 +470,17 @@ Open the browser at `http://localhost:8088/`
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/936a4faf-e5b5-4d5b-84c5-fb7292ee749b)
 
 
-## Remote
+## Remote (AWS EC2 t2.mcicro Ubuntu 22.0 server)
 
-Spring Boot Security executing at AWS EC2 Ubuntu 22.0 server. It publishes at URL: 
+**Spring Boot Security** executing at AWS EC2 Ubuntu 22.0 server. It publishes at URL: 
 
 `http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home`: [link](http://ec2-3-68-82-57.eu-central-1.compute.amazonaws.com:8088/home)
+
+> [!NOTE]
+> When an **AWS EC2 instance, such as a t2.micro**, is stopped and then started again, it receives a **new public IP address**.
+> This occurs because public IP addresses are dynamically assigned from a pool of available IPs at the time the instance starts.
+> Unlike `Elastic IPs`, which are static and persist across instance stops and starts, standard public IPs are released when the instance stops and a new one is assigned upon start.
+> To maintain a consistent IP address, **an Elastic IP must be associated with the instance.**
 
 ![image](https://github.com/AlbertProfe/securityDeploy/assets/20115148/0d40e357-6245-4ad4-b521-2029c89f7434)
 
